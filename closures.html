@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Closures</title>
+    </head>
+    <body>
+        <script>
+            function outerFunc(){
+                let count = 0;
+                return function innerFunc(){
+                    count++;
+                    document.write(count,`<br>`);
+                }
+            }
+           let x = outerFunc();
+           x();          //1
+           x();          //2
+           x();          //3
+           x();          //4
+           x();          //5
+        </script>
+    </body>
+</html>

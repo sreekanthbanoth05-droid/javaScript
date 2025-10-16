@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>this keyword</title>
+    </head>
+    <body>
+        <!-- <script>     (26/03/2025    0:32:00)
+            //directly printing this keyword
+            console.log(this);          //Window
+        </script> -->
+
+        <!-- <script>
+            //IMP
+            //behevior of this with function expression
+            let obj1 = {
+                "name" : "FNS !!!",
+                "test_func" : function(){
+                    document.write(this.name);
+                }
+            };
+            obj1.test_func();           //FNS !!!
+        </script> -->
+
+        <!-- <script>
+            //IMP
+            //behevior of this in arrow function
+            let obj1 = {
+                "name" : "JavaScript",
+                "test_func" : ()=>{
+                    console.log(this.name);
+                }
+            };
+            obj1.test_func();           //empty / undefined
+        </script> -->
+
+        <!-- <script>
+            //behevior of this in function declaration with non strict mode
+            function func_one(){
+                console.log(this);
+            }
+            func_one();                 //Window
+        </script> -->
+
+        <!-- <script>
+            //behevior of this in function declaration with strict mode
+            "use strict"
+             function func_one(){
+                console.log(this);
+            }
+            func_one();                 //undefined
+        </script> -->
+
+        
+        <!-- <button id="btn1">Button1</button>
+        <script>            //behevior of this in EventListeners
+            let btn1 = document.getElementById("btn1");
+            btn1.addEventListener("click", function(){
+                console.log(this);          //Button (Element)
+            });
+        </script> -->
+    </body>
+</html>

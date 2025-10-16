@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipulations</title>
+    <style>
+        .c1{
+            color: green;
+        }
+        .c2{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <!-- <button id="my_btn">Button2</button>
+    <script>                                                    //Event Handling   (25/03/2025)
+        let my_btn= document.getElementById("my_btn");
+
+        my_btn.addEventListener("click", test_func);
+
+        setTimeout(function(){
+            my_btn.removeEventListener("click", test_func);
+        },2000);
+
+        function test_func(){
+            console.log("Button2 clicked");
+        }
+    </script> -->
+
+    <!-- <button id="btn_one">Button1</button>
+    <script>
+        let btn_one = document.getElementById("btn_one");
+
+        btn_one.addEventListener("click", ()=>{          //addEventListener()
+            alert("Button1 clicked");
+        });
+    </script> -->
+
+    <!-- <fieldset>
+        <legend>Login Form</legend>
+        <input type="text" id="username" placeholder="Enter Username"><br><br>
+        <input type="password" id="password" placeholder="Enter password"><br><br>
+        <button onclick = "login()">Login</button><br><br>
+        <h1 id="res"></h1>
+    </fieldset>
+    <script>                                                     //CSS Manipulathion
+        let login = ()=>{
+            let username = document.getElementById("username").value;
+            let password = document.getElementById("password").value;
+            let h1 = document.getElementById("res");
+            
+            if(username == "fns" && password == "fns@123"){
+                h1.innerHTML = "Login Success";
+                if(h1.classList.contains("c2")){
+                    h1.classList.remove("c2");
+                }
+                h1.classList.add("c1");
+            }else{
+                h1.innerHTML = "Login Failed";
+                if(h1.classList.contains("c1")){
+                    h1.classList.remove("c1");
+                }
+                h1.classList.add("c2");
+            }
+        }
+    </script> -->
+
+    <!-- <p></p>
+    <script>                                          //Attribite Manipulation
+        let p = document.querySelector("p");
+
+        p.setAttribute("class","c1");          //go to inspect and check the elements <p class="c1"></p>
+
+        let res = p.getAttribute("class");
+        document.write(res);                   //  c1
+
+        p.removeAttribute("class");            //go to inspect and check the elements <p></p>
+
+        let res1 = p.hasAttribute("class");    //  c1false
+        document.write(res1);
+    </script> -->
+
+    <!-- <div id="my_div"></div>
+    <script>                                                   //Element Manipulation
+        let my_div = document.getElementById("my_div");
+
+        let p = document.createElement("p");
+        p.innerHTML = "Hello";
+        my_div.appendChild(p);    //Hello
+
+        let h1 = document.createElement("h1");
+        h1.innerText = "Finishing School";
+        my_div.insertBefore(h1,p);  //Finishing School Hello
+
+        let xerox_h1 = h1.cloneNode(true);
+        my_div.appendChild(xerox_h1);  //Finishing School
+
+        my_div.removeChild(p);  //Finishing School  Finishing School
+
+        let h2 = document.createElement("h2");
+        h2.innerText = "Welcome";
+        my_div.replaceChild(h2,xerox_h1);  //Finishing School Welcome
+    </script> -->
+
+    <!-- <p></p>
+    <p></p>
+    <p></p>
+    <p class="c1"></p>
+    <p class="c1"></p>
+    <p class="c1"></p>
+    <script>                                                     //Access DOM Manipulation
+        let first_p = document.querySelector("p");
+        first_p.innerHTML = "Finishing School1";
+        first_p.innerHTML = "Finishing School2";
+        first_p.innerHTML = "Finishing School3";
+
+        let first_c1 = document.querySelector(".c1");
+        first_c1.innerHTML = "Finishing School1";
+        first_c1.innerHTML = "Finishing School2";
+        first_c1.innerHTML = "Finishing School3";
+    </script>
+
+    <script> //for...of loop
+        let all_p1 = document.querySelectorAll("p");
+        for(let p of all_p1){
+            p.innerHTML = "Hello";
+        }
+
+        let all_c1 = document.querySelectorAll(".c1");
+        for(let c1 of all_c1){
+            c1.innerHTML = "Welcome";
+        }
+    </script> -->
+
+    <!-- <h1 class="c1"></h1>
+    <h1 class="c1"></h1>
+    <h1 class="c2"></h1>
+    <h1 class="c2"></h1>
+    <h1 class="c1"></h1>
+    <h1 class="c2"></h1>
+    <script>
+        let all_c1=document.getElementsByClassName("c1");
+        all_c1[0].innerHTML = "Finishing School1";
+        all_c1[1].innerHTML = "Finishing School2";
+        all_c1[2].innerHTML = "Finishing School3";
+
+        let all_c2=document.getElementsByClassName("c2");
+        all_c2[0].innerHTML = "Finishing School4";
+        all_c2[1].innerHTML = "Finishing School5";
+        all_c2[2].innerHTML = "Finishing School6";
+    </script> -->
+
+    <!-- <p class="c1"></p>
+    <p class="c2"></p>
+    <p class="c1"></p>
+    <p class="c2"></p>
+    <script>
+        let all_c1=document.getElementsByClassName("c1");
+        all_c1[0].innerHTML = "Finishing School1";
+        all_c1[1].innerHTML = "Finishing School2";
+
+        let all_c2=document.getElementsByClassName("c2");
+        all_c2[0].innerHTML = "Finishing School3";
+        all_c2[1].innerHTML = "Finishing School4";
+    </script> -->
+
+
+    <!-- <h1></h1>
+    <h1></h1>
+    <h2></h2>
+    <h2></h2>
+    <h1></h1>
+    <h2></h2>
+
+    <script>
+        let all_head = document.getElementsByTagName("h");
+        // all_head[0].innerHTML = "Finishing School";
+        // all_head[1].innerHTML = "Finishing Schoo2";
+        // all_head[2].innerHTML = "Finishing Schoo3";
+        // all_head[3].innerHTML = "Finishing Schoo4";
+        // all_head[4].innerHTML = "Finishing Schoo5";
+
+        for(let h of all_head){
+            h.innerHTML="Finishing School";
+        }
+    </script> -->
+
+    <!-- <p></p>
+    <p></p>
+    <p></p>
+    <p></p>
+    <p></p>
+    <script>
+        let all_para = document.getElementsByTagName("p");   //getElementByTagName  (used to access the elements)
+        // all_para[0].innerHTML = "Finishing School1";
+        // all_para[1].innerHTML = "Finishing School2";
+        // all_para[2].innerHTML = "Finishing School3";
+        // all_para[3].innerHTML = "Finishing School4";
+        // all_para[4].innerHTML = "Finishing School5";
+
+        for(let p of all_para){
+            p.innerHTML="Finishing School";
+        }
+    </script> -->
+
+    <!-- <input type="text" id="my_input" value="Finishing School">
+    <button onclick="changeText()">Change Text</button>
+    <script>
+        let changeText = ()=>{
+            document.getElementById("my_input").innerHTML = "FNS Feb Batch !!!";
+        }
+    </script> -->
+
+    <!-- <p id="my_para"></p>
+    <script>
+        document.getElementById("my_para").innerHTML = "Finishing School";
+    </script> -->
+
+    
+</body>
+</html>

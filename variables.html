@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>variables</title>
+    </head>
+    <body>
+        <script>
+            //number
+            //we can assign number is 5 ways
+            //1) decimal 2) float 3) hexadecimal 4) octal 5) binary
+            //hexadecimal prefix with 0x
+            //octal prefix with 0o
+            //binary prefix with 0b
+            //hexadecimal, octal and binary converts to decimal
+            var decimal = 100;
+            document.write(decimal, "<br>");
+
+            var fractional = 100.12345;
+            document.write(fractional, "<br>");
+
+            var hexadecimal = 0x123ABC;
+            document.write(hexadecimal, "<br>");
+
+            var octal = 0o123;
+            document.write(octal, "<br>");
+
+            var binary = 0b1010;
+            document.write(binary, "<br>");
+            document.write("--------------------------------------", "<br>");
+
+            var num1 = 200;
+            var num2 = 100;
+            var addition = num1 + num2;
+            document.write("Addition :", addition , "<br>");
+            //subtraction
+            var num1 = 200;
+            var num2 = 100;
+            var subtraction = num1 - num2;
+            document.write("Subtraction :", subtraction, "<br>");
+            //multiplication
+            var num1 = 200;
+            var num2 = 100;
+            var multiplication = num1 * num2;
+            document.write("Multiplicatin :", multiplication, "<br>");
+            //division
+            var num1 = 200;
+            var num2 = 100;
+            var division = num1 / num2;
+            document.write("Division :", division, "<br>");
+            //sqare of a num1
+            var num1 = 200;
+            var num2 = 100;
+            var square = num1 * num1;
+            document.write("Square :", square, "<br>");
+            //cube of a num2
+            var num1 = 200;
+            var num2 = 100;
+            var cube = num2 * num2 * num2;
+            document.write("Cube :", cube, "<br>");
+            document.write("--------------------------------------", "<br>");
+
+            //string
+            var sub = "FNS !!!";
+            var wish = `Welcome to ${sub}`;
+            document.write(wish, `<br>`);
+            document.write("--------------------------------------", "<br>");
+          
+            //boolean
+            var flag = true;
+            var flag1 = false;
+            flag?document.write(`FNS !!!`, `<br>`):document.write(`JS !!!`,`<br>`);
+            !flag?document.write(`FNS !!!`, `<br>`):document.write(`JS !!!`,`<br>`);
+            flag1?document.write(`FNS !!!`, `<br>`):document.write(`JS !!!`,`<br>`);
+            !flag1?document.write(`FNS !!!`, `<br>`):document.write(`JS !!!`,`<br>`);
+            document.write("--------------------------------------", "<br>");
+
+            //Undefined
+            var x;
+            document.write(x, `<br>`);
+            document.write(x+10, `<br>`);
+            document.write(x/10, `<br>`); 
+            document.write("--------------------------------------", "<br>");
+
+            //null
+            var y = null;
+            document.write(y, `<br>`);
+            document.write(y+10, `<br>`);
+            document.write(y/10, `<br>`);
+            document.write("--------------------------------------", "<br>");
+
+            //bigint
+            var large = 
+            123456789123456789123456789123456789123456789123456789123456789123456789123456789123456789123456789123456789123456789123456789123456789123456789123456789123456789123456789123456789n;
+            document.write(large,`<br>`);
+            document.write("--------------------------------------", "<br>");
+
+            //symbol
+            var secured = Symbol(100);
+            document.write(secured);
+
+        </script>
+    </body>
+</html>

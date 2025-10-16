@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>call, apply and bind</title>
+    </head>
+    <body>
+        <script>      //(26/03/2025)
+            let obj1 = {
+                "num1" : 100
+            };
+            
+            //obj1 available in the form of a 'this'
+            function func_one(param1,param2,param3){
+                document.write(this.num1 + param1 + param2 + param3);
+            }
+            func_one.call(obj1,200,300,400, `<br>`)      //1000
+
+            let arr1 = [50,100,150];
+            func_one.apply(obj1, arr1);                  //400
+
+            //whenever we merge obj1 and func_one we will get new_func and to bind it
+            let new_func = func_one.bind(obj1);
+            new_func(25,50,75);                          //250
+        </script>
+    </body>
+</html>

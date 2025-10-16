@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Functins</title>
+    </head>
+    <body>
+        <!-- <script>
+            function func_one(){
+                document.write(`Hello,FNS !!!`);
+            }
+            func_one();
+        </script>- -->
+        <!--<script>
+             let func_one=function(){
+                document.write(`Hello,FNS !!!`);
+            }
+            func_one();
+        </script>-->
+
+        <!--<script>
+             let func_one=()=>{
+                document.write(`Hello,FNS !!!`);
+            }
+            func_one();
+        </script>-->
+
+        <!--script>
+            function addition(){
+                let num1 = 200;
+                let num2 = 100;
+                let result = num1 + num2;
+                document.write(result);
+            }
+            addition();
+        </script>-->
+
+        <!-- <script>
+            let addition = function (){
+                let num1 = 200;
+                let num2 = 100;
+                let result = num1 + num2;
+                document.write(result);
+            }
+            addition();
+        </script> -->
+
+       <!-- <script>
+         let addition = ()=>{
+            let num1 = 200;
+            let num2 = 100;
+            let result = num1 + num2;
+            document.write(result);
+        }
+        addition();
+       </script> -->
+
+        <!--<script>
+            //with param no return type
+            function addition(param1, param2){
+                let result = param1 + param2;
+                document.write(result);
+            }
+            addition(200,100);
+        </script>-->
+
+        <!-- <script>
+            //no param with return type
+            function addition(){
+                let num1 = 200;
+                let num2 = 100;
+                let result = num1 + num2;
+                return result;   
+            }
+            let res=addition();
+            document.write(res);
+        </script> -->
+
+        <!--<script>
+            //with param with return type
+            function addition(param1, param2){
+                let result = param1 + param2;
+                return result;
+            }
+            let res = addition(200,100);
+            document.write(res);
+        </script>-->
+
+        <!-- <script>
+            function triangle(){
+                let num1 = 40;
+                let num2 = 30;
+                let num3 = 1/2;
+                let result = num1 * num2 * num3;
+                document.write(result);
+            }
+            triangle();
+        </script> -->
+
+        <!--<script>
+            function triangle(param1,param2,param3){
+                let result = param1 * param2 * param3;
+                document.write(result);
+            }
+            triangle(1/2,40,30);
+        </script>-->
+
+        <!--<script>
+            function triangle(){
+                let num1 = 40;
+                let num2 = 30;
+                let num3 = 1/2;
+                let result = num1 * num2 * num3;
+                return result;
+            }
+            let res = triangle();
+            document.write(res);
+        </script>-->
+        
+        <!--<script>
+            function triangle(param1, param2, param3){
+                let result = param1 * param2 * param3;
+                return result;
+            }    
+            let res = triangle(1/2,40,30); 
+            document.write(res);       
+        </script>-->
+
+        <!-- <script>
+            let func_one = (...param1)=>{
+                console.table(param1);
+            };
+            func_one(10);
+            func_one(100,200,300,400,500);
+            func_one(undefined,100,`Hello`,null);
+        </script> -->
+
+        <!-- <script>
+            let func_one = (...param1, ...param2)=>{
+
+            }
+            //A rest parameter must be last in a parameter list.
+        </script> -->
+
+        <!-- <script>
+            let func_one = (param1, param2, ...param3)=>{
+                console.log(param1, param2, param3);
+            }
+            func_one();                                  //undefined undefined []
+            func_one(100,200,300,);                      //100 200 [300]
+            func_one(10,20,30,40,50);                    //10 20 [30, 40, 50]
+            func_one(undefined,undefined,undefined);     //undefined undefined [undefined]
+            func_one(null,null,null);                    //null null [null]
+        </script> -->
+
+        <!--<script>
+            let func_one = (param1=100, param2=200, param3=300)=>{
+                console.log(param1, param2, param3);
+
+            };
+            func_one();                             //100 200 300
+            func_one(1000);                         //1000 200 300
+            func_one(undefined,undefined,3000);     //100 200 3000
+            func_one(null, null, null);             //null null null
+        </script>-->
+
+        <!--<script>
+            let func_one = (param1, param2="Hello", ...param3)=>{
+                console.log(param1, param2, param3);
+
+            }
+            func_one();                                //undefined 'Hello' []
+            func_one(undefined,undefined,undefined);   //undefined 'Hello' [undefined]
+            func_one(null,null,null);                  //null null [null]
+        </script>-->
+
+       <!-- <fieldset>
+        <legend>LOGIN FORM</legend>
+
+        <input type="text" id="uname" placeholder="enter user name">
+        <br><br>
+        <input type ="password" id="upwd" placeholder="enter password">
+        <br><br>
+        <button onclick="login()">Login</button>
+        <br><br>
+        <p id="res"></p>
+       </fieldset>
+       <script>
+        let login = ()=>{
+            let x = document.getElementById("uname").value; 
+            let y = document.getElementById("upwd").value;
+            
+            x == "fns" && y == "fns@123" ? document.getElementById("res").innerHTML = "Login success" : document.getElementById("res").innerHTML = "Login fail";
+        }
+       </script> -->
+
+       <!-- <fieldset>
+        <legend>CALCULATOR</legend>
+        <input type="number" id="num1" placeholder="enter first number">
+        <br><br>
+        <input type="number" id="num2" placeholder="enter second number">
+        <br><br>
+        <input type="number" id="num3" placeholder="result here">
+        <br><br>
+        <button onclick="add()">Add</button>
+        <button onclick="sub()">Sub</button>
+       </fieldset>
+       <script>
+        let add = ()=>{
+            let x = parseInt(document.getElementById("num1").value);
+            let y = parseInt(document.getElementById("num2").value);
+            let res = x + y;
+            document.getElementById("num3").value = res;
+        };
+        let sub = ()=>{
+            let x = parseInt(document.getElementById("num1").value);
+            let y = parseInt(document.getElementById("num2").value);
+            let res = x - y;
+            document.getElementById("num3").value = res;
+        };
+       </script> -->
+
+       <!-- <fieldset>
+        <input type="text" id="firstname" placeholder="Frst Name">
+        <br><br>
+        <input type="text" id="lastname" placeholder="Last Name">
+        <br><br>
+        <input type="text" id="fullname" placeholder="Full Name">
+        <br><br>
+        <button onclick="fullname()">FullName</button>
+        <h1>Welcome to Excelr@FullStack</h1>
+       </fieldset>
+       <script>
+        let fullname = ()=>{
+            let x = document.getElementById("firstname").value;
+            let y = document.getElementById("lastname").value;
+            let res = x + " " + y;
+            document.getElementById("fullname").value = res;
+        }
+       </script> -->
+
+       <!-- <fieldset>
+        <legend>CALCULATOR</legend>
+        <input type="number" id="a" placeholder="Enter first number">
+        <br><br>
+        <input type="number" id="b" placeholder="Enter second number">
+        <br><br>
+        <input type="number" id="num3" placeholder="result here">
+        <br><br>
+
+        <button onclick="add()">Add</button>
+        <button onclick="sub()">Sub</button>
+        <button onclick="mul()">Mul</button>
+        <button onclick="div()">Div</button>
+       </fieldset>
+       <script>
+        let add = ()=>{
+            let x = parseInt(document.getElementById("a").value);
+            let y = parseInt(document.getElementById("b").value);
+            let res = x + y;
+            document.getElementById("num3").value = res;
+        };
+      
+       </script> -->
+
+
+
+    </body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Currying</title>
+    </head>
+    <body>
+        <!-- <script>
+            //IMP
+            // let addition = (param1, param2, param3)=>{
+            //     document.write(param1+param2+param3,`<br>`);
+            // };
+            // addition(100,200,300);               //600
+
+            let addition = (para1)=>{
+                return (param2)=>{
+                    return (param3)=>{
+                        document.write(para1+param2+param3,`<br>`);
+                    }
+                }
+            }
+            let x = addition(100);
+            let y = x(200);
+            y(300);
+            //            //or
+            // addition(100)(200)(300);
+        </script> -->
+
+        <!-- <script>
+            let func_one = ()=>100;
+            let res = func_one();
+            document.write(res);           //100
+        </script> -->
+
+        <!-- <script>
+            // let func_one = (param1)=>{
+            //     return param1 * param1;
+            // }
+            // let res = func_one(100);
+            // document.write(res);        //10000
+              //------(or)-------
+            let func_one = param1=>param1 * param1;
+            let res = func_one(100);
+            document.write(res);           //10000
+        </script> -->
+
+        <!-- <script>
+            document.write(typeof "Hello", `<br>`);
+            document.write(typeof 100, `<br>`);
+            document.write(typeof true, `<br>`);
+            document.write(typeof undefined, `<br>`);
+            document.write(typeof null, `<br>`);
+            document.write(typeof {}, `<br>`);
+            document.write(typeof [], `<br>`);
+            document.write(typeof function(){}, `<br>`);
+        </script> -->
+    </body>
+</html>

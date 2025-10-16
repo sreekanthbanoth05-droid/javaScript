@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Jquery Ex</title>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    </head>
+    <body>
+        <script>
+            //(14/03/2025   2:27:00)
+            let get_employees = new Promise((resolve, reject)=>{
+                //$.ajax({}); used to call the jquery
+                $.ajax({
+                    "method" : "GET",     //read the data
+                    "url" : "https://jsonplaceholder.typicode.com/users",   //server url
+                    "success" : (posRes)=>{
+                        resolve(posRes);
+                    },
+                    "error" : (errRes)=>{
+                        reject(errRes);
+                    }
+                });
+            });
+            let consume = async ()=>{
+                let res = await get_employees;
+                // console.log(res);
+                let data = res;
+                console.log(data);
+                document.write(`<table border="1"
+                                       align="center"
+                                       cellpadding="10px"
+                                       cellspacing="10px">
+                                    <tr>
+                                        <th>email</th>
+                                        <th>id</th>
+                                        <th>name</th>
+                                        <th>phone</th>
+                                        <th>username</th>
+                                        <th>website</th>
+                                    </tr>`);
+                for(let element of data){  // <td><img src = ${element.avatar} width = "100px"></td>   if images are there use this
+                    document.write(`<tr>
+                            <td>${element.email}</td>
+                            <td>${element.id}</td>
+                            <td>${element.name}</td>
+                            <td>${element.phone}</td>
+                            <td>${element.username}</td>
+                            <td>${element.website}</td>
+                            </tr>`);
+                }
+            }
+            consume();
+        </script>
+    </body>
+</html>

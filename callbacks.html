@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Callbacks</title>
+    </head>
+    <body>
+        <!-- <script>
+            // Callback function 13-03-2025
+
+            let func_one = (param1)=>{
+                param1();
+            }
+            func_one( ()=>{
+                document.write(`Welcome to Callbacks !!!`);
+            } );
+        </script> -->
+
+        <!-- <script>
+            let fullstack = (param1, param2, param3)=>{
+                param1();
+               let x = param2();
+               document.write(x,`<br>`);
+                let y = param3();
+                document.write(y,`<br>`);
+            }
+            //fullstack( ()=>{}, ()=>{}, ()=>{} );
+            fullstack( ()=>{
+                document.write(`ReactJS`,`<br>`);
+            }, ()=>{
+                return `Spring Boot`;
+            }, ()=>{
+                return `MongoDB`;
+            });
+        </script> -->
+
+        <!--script>
+            //Addition  0:33:00
+
+            // let addition = (num, callback)=>{
+            //     callback(num+5, false);
+            // }
+            // addition(5, (addRes, flag)=>{
+            //     if(!flag)
+            //         document.write(addRes);       //10
+            // });
+            
+
+
+            //Subtraction
+
+            /*let subtraction = (num, callback)=>{
+                callback(num-3, false);
+            }
+            subtraction(addRes, (subRes, flag)=>{
+                if(!flag){
+                    //document.write(subRes);
+                           
+                 }
+            });
+            */
+
+
+            //multiplication
+
+            /*let multiplication = (num, callback)=>{
+                callback(num*7, false);
+            }
+            multiplication(2, (mulRes, flag)=>{
+                if(!flag);
+                document.write(mulRes);
+            });
+            */
+
+
+            //division
+
+           /* let division = (num, callback)=>{
+                callback(num/2, false);
+            }
+            division(14, (divRes, flag)=>{
+                if(!flag);
+                document.write(divRes);
+            });
+            */
+        </script>-->
+
+        <!-- <script>
+            // =>Promises function
+
+            //Promise creation
+            let promise1 = new Promise( (resolve, reject)=>{
+                resolve("Got The Data From Server Successfully !!!");
+            });
+
+            //Promis call - outdated code
+           /* promise1.then( (posRes)=>{
+                document.write(posRes);
+            }, (errRes)=>{
+                document.write(errRes);
+            });*/
+
+            //Promis call - latest code
+            let consume = async ()=>{
+                let res = await promise1;
+                document.write(res);
+            };
+            consume();
+        </script> -->
+
+        <!-- <script>
+            //it generates ofter the 5sec (setTimeout)
+            let promise1 = new Promise( (resolve, reject)=>{
+                setTimeout( ()=>{
+                    resolve(`Hello, FNS !!!`);
+                },5000);
+            });
+            /*promise1.then((posRes)=>{
+                document.write(posRes);
+            },(errRes)=>{
+                document.write(errRes);
+            });*/
+                
+            let consume = async ()=>{
+                let res = await promise1;
+                document.write(res);           //Hello, FNS !!!
+            };
+            consume();
+        </script> -->
+
+        <!-- <script>
+            let promise1 = new Promise((resolve, reject)=>{
+                setTimeout(()=>{
+                    resolve("Promise1");
+                },5000);
+            });
+            let promise2 = new Promise((resolve, reject)=>{
+                setTimeout(()=>{
+                    resolve("Promise2");
+                },10000);
+            });
+            let promise3 = new Promise((resolve, reject)=>{
+                setTimeout(()=>{
+                    resolve("Promise3");
+                },15000);
+            });
+
+            // Promise.all() used to execute all the promises at a time
+            // Promise.all([promise1, promise2, promise3]).then((posRes)=>{
+            //     console.log(posRes);
+            // },(errRes)=>{
+            //     console.log(errRes);
+            // });
+
+            // Promise.race() used to know which promise execute first    o/p(promise1)
+            // Promise.race([promise1, promise2, promise3]).then((posRes)=>{
+            //     console.log(posRes);
+            // }, (errRes)=>{
+            //     console.log(errRes);
+            // });  
+        </script> -->
+
+        <!-- <script>
+            let promise1 = new Promise((resolve, reject)=>{
+                setTimeout(()=>{
+                    resolve("Promise1");
+                },5000);
+            });
+            let promise2 = new Promise((resolve, reject)=>{
+                setTimeout(()=>{
+                    reject("Error");
+                },10000);
+            });
+            let promise3 = new Promise((resolve, reject)=>{
+                setTimeout(()=>{
+                    resolve("Promise3");
+                },15000);
+            });
+            Promise.all([promise1, promise2, promise3]).then((posRes)=>{
+                console.log(posRes);
+            },(errRes)=>{
+                console.log(errRes);
+            });
+
+            // Promise.race() used to know which promise execute first    o/p(promise1)
+            // Promise.race([promise1, promise2, promise3]).then((posRes)=>{
+            //     console.log(posRes);
+            // }, (errRes)=>{
+            //     console.log(errRes);
+            // }); 
+
+            // Promise.allSettled([promise1, promise2, promise3]).then((posRes)=>{
+            //     console.log(posRes);
+            // }, (errRes)=>{
+            //     console.log(errRes);
+            // });
+        </script> -->
+
+        <!-- <script>
+            let promise1 = new Promise((resolve, reject)=>{
+                setTimeout(()=>{
+                    resolve("Hello_1");
+                },0);
+            });
+            let promise2 = new Promise((resolve, reject)=>{
+                resolve("Hello_2");
+            });
+            promise1.then((posRes)=>{
+                document.write(posRes);
+            },(errRes)=>{});
+            
+            promise2.then((posRes)=>{
+                document.write(posRes);
+            },(errRes)=>{});
+        </script> -->
+
+
+        <!-- <script>
+            let addition = (num)=>{
+            return new Promise((resolve, reject)=>{
+                resolve(num+5);
+            });
+            };
+
+            let subtraction = (num)=>{
+                return new Promise((resolve, reject)=>{
+                    resolve(num-3);
+                });
+            }
+
+            //Multiplication
+            let multiplication = (num)=>{
+                return new Promise((resolve, reject)=>{
+                    resolve(num*2);
+                });
+            };
+
+            //division
+            let division = (num)=>{
+            return new Promise((resolve, reject)=>{
+                resolve(num/2);
+            });
+            };
+
+            let consume = async ()=>{
+                let addRes = await addition(5);
+                let subRes = await subtraction(addRes);
+                let mulRes = await multiplication(10);
+                let divRes = await division(100);
+
+                document.write(addRes,`<br>`);         //10
+                document.write(subRes,`<br>`);         //7
+                document.write(mulRes,`<br>`);         //20
+                document.write(divRes,`<br>`);         //50
+            };
+            consume();
+        </script> -->
+
+        <!--<script>
+            //2:26:00  13/03
+            let obj1 = {
+                "key1" : 100,
+                "key2" : 200,
+                "key3" : 300
+            };
+
+            //Sol1 : by using dot(.) operator
+            let num1 = obj1.key1;
+            let num2 = obj1.key2;
+            let num3 = obj1.key3;
+            document.write(num1, num2, num3, `<br>`);
+
+            //ES6
+            //Destructuring
+            let{key1, key2, key3} = obj1;
+            document.write(key1,key2,key3, `<br>`);
+
+            //sol2 : by using [] operator
+            let n1 = obj1["key1"];
+            let n2 = obj1["key2"];
+            let n3 = obj1["key3"];
+            document.write(n1, n2, n3, `<br>`);
+
+            //for..in loop
+            for(let key in obj1){
+                document.write(obj1[key]);
+            }
+        </script>-->
+
+        <!--<script>
+            let obj1 = {
+                "frontend" : "ReactJS",
+                "backend" : "Spring Boot",
+                "database" :"MySQL",
+                "cloud" : "AWS Server"
+            };
+            //Sol1 : by using dot(.) operator
+            let text1 = obj1.frontend;
+            let text2 = obj1.backend;
+            let text3 = obj1.database;
+            let text4 = obj1.cloud;
+            document.write(text1, text2, text3, text4, `<br>`);
+
+            //Destructuring
+            let{frontend, backend, database, cloud} = obj1;
+            document.write(frontend, backend, database, cloud, `<br>`);
+
+             //sol2 : by using [] operator
+             let n1 = obj1["frontend"];
+            let n2 = obj1["backend"];
+            let n3 = obj1["database"];
+            let n4 = obj1["cloud"];
+            document.write(n1, n2, n3,n4, `<br>`);
+
+             //for..in loop
+             for(let text in obj1){
+                document.write(obj1[text]);
+            }
+        </script>-->
+
+        <!-- <script>
+            let employees = [{"eno":111,"ename":"Emp1","esal":10000,"eimage":"https://reqres.in/img/faces/7-image.jpg"},
+                             {"eno":222,"ename":"Emp2","esal":20000,"eimage":"https://reqres.in/img/faces/6-image.jpg"},
+                             {"eno":333,"ename":"Emp3","esal":30000,"eimage":"https://reqres.in/img/faces/5-image.jpg"},
+                             {"eno":444,"ename":"Emp4","esal":40000,"eimage":"https://reqres.in/img/faces/4-image.jpg"},
+                             {"eno":555,"ename":"Emp5","esal":50000,"eimage":"https://reqres.in/img/faces/3-image.jpg"}];
+        </script> -->
+
+        
+        <!-- <script>
+            // Constructor function  (14/03/2025)
+
+            function class_one(){
+                this.var_one = "Hello";
+                this.var_two = "Welcome";   
+            }
+            let obj = new class_one();
+            let x = obj.var_one;
+            let y = obj.var_two;
+            document.write(x);
+            document.write(y);
+        </script> -->
+
+        <!-- <script>
+            function class_one(){
+                this.func_one = function(){
+                    document.write(`func_one`);
+                }
+
+                this.func_two = function(){
+                    return`func_two`;
+                }
+
+                this.func_three = function(param1){
+                    document.write(param1);
+                }
+
+                this.func_four = function(param1){
+                    return param1;
+                }
+            }
+            let obj = new class_one();
+            obj.func_one();
+            let x = obj.func_two();
+            document.write(x);
+            obj.func_three(`func_three`);
+            let y = obj.func_four(`func_four`);
+            document.write(y);
+        </script> -->
+
+        <!--<script>
+            function class_one(){
+                this.var_one = `Hello`;
+                this.var_two = `Sreekanth`;
+                this.func_one = function(){
+                    return `Welcome`;
+                }
+                this.func_two = function(){
+                    return `to Excelr`;
+                }
+            }
+            let obj = new class_one();
+            let x = obj.var_one;
+            document.write(x);
+            let a = obj.var_two;
+            document.write(a);
+            let y = obj.func_one();
+            document.write(y);
+            let b = obj.func_two();
+            document.write(b);
+        </script>-->
+
+        <!--<script>
+            //prototype  
+
+            function class_one(){
+
+            }
+            class_one.prototype.num1 = 200;
+            class_one.prototype.num2 = 100;
+
+            let obj = new class_one();
+            let x = obj.num1;
+            let y = obj.num2;
+            let addition = x+y;
+            document.write(addition);
+
+            let subtraction = x-y;
+            document.write(subtraction);
+        </script>-->
+
+        <!--<script>
+            function class_one(){
+
+            }
+            class_one.prototype.func_one = function(){
+                document.write(`Hello`);
+            }
+            class_one.prototype.func_two = function(){
+                return `Welcome`;
+            }
+            let obj = new class_one();
+            obj.func_one();
+
+            let x = obj.func_two();
+            document.write(x);
+        </script>-->
+
+        <!-- <script>
+            //prototype chaining  ( Object.create(); )
+            
+            function class_one(){}
+            class_one.prototype.num1 = 200;
+
+            function class_two(){}
+            class_two.prototype = Object.create(class_one.prototype);
+            class_two.prototype.num2 = 100;
+            
+            function class_three(){}
+            class_three.prototype = Object.create(class_two.prototype);
+            class_three.prototype.num3 = 50;
+
+            let obj = new class_three();
+            let x = obj.num1;
+            let y = obj.num2;
+            let z = obj.num3;
+            document.write(x,y,z);
+        </script> -->
+
+        <!-- <script>
+            function class_one(){}
+            class_one.prototype.func_one = function(){
+                document.write(100);
+            }
+            function class_two(){}
+                class_two.prototype = Object.create(class_one.prototype);
+                class_two.prototype.func_two = function(){
+                    return 200;
+                }
+            function class_three(){}
+                class_three.prototype = Object.create(class_two.prototype);
+                class_three.prototype.func_three = function(){
+                    return 100;
+                }
+            function class_four(){}
+                class_four.prototype = Object.create(class_three.prototype);
+                class_four.prototype.func_four = function(){
+                    return 50;
+                }
+            let obj1 = new class_two();
+            obj1.func_one();
+            let x = obj1.func_two();
+            document.write(x);
+
+            let obj2 = new class_four();
+            let y = obj2.func_three();
+            document.write(y);
+            let z = obj2.func_four();
+            document.write(z);
+        </script> -->
+
+
+
+        <!-- <script>
+            //IIFE function    (14/03/2025   1:34:00)
+
+            (function(){
+                document.write(`Welcome to IIFE !!!`);
+            })()
+        </script> -->
+
+        <!-- <script>
+           let x = (function(){
+                return `Welcome`;
+            })()
+            document.write(x);
+        </script> -->
+
+        <!-- <script>
+            let x = (function(param1){
+                return param1*param1;
+            })(100);
+            document.write(x);
+        </script> -->
+
+        <!-- <script>
+
+            //Higher order function (14/03/2025   1:53:00)
+
+            let calculator = (num1, num2, callback)=>{
+                return callback(num1, num2);
+            }
+            let addition = (num1, num2)=>{
+                document.write(num1+num2);
+            }
+            let subtraction = (num1, num2)=>{
+                document.write(num1-num2);
+            }
+            calculator(200, 100, addition);
+            subtraction(200, 100, subtraction);
+        </script> -->
+
+        <!-- <script>
+            // Generator function   (14/03/2025   2:19:00)
+
+            function *func_one(){
+                yield 100;
+                yield 200;
+                yield 300;
+            }
+            let cursor = func_one();
+            console.log(cursor.next());
+            console.log(cursor.next());
+            console.log(cursor.next());
+        </script> -->
+    </body>
+</html>

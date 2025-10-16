@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <script>
+        let arr1 = [10,20,30,40,50];
+
+        let ele1 = arr1[0];
+        let ele2 = arr1[1];
+        let ele3 = arr1[2];
+        let ele4 = arr1[3];
+        let ele5 = arr1[4]; 
+        let ele6 = arr1[5];          //undefined
+        let ele7 = arr1[-1];         //undefined
+        document.write(ele1 + "<br>" + ele2 + "<br>" + ele3 + "<br>" + ele4 + "<br>" + ele5 + "<br>" + ele6 + "<br>" + ele7 + "<br>");
+    </script> -->
+
+    <!-- <script>
+        //find length of elements
+         let arr1 = [10,20,30,40,50];
+         let no_of_elements = arr1.length;
+         document.write(no_of_elements + "<br>");    //5
+
+         arr1.length = 3;
+
+         let ele1 = arr1[0];
+         document.write(ele1 + "<br>");        //10
+         let ele2 = arr1[3];
+         document.write(ele2 + "<br>");        //undefined
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [];
+
+        arr1[100] = 1000;
+        let no_of_elements = arr1.length;
+         document.write(no_of_elements + "<br>");   //101
+    </script> -->
+
+    <!-- <script>
+        //at() 
+        let arr1 = [100,200,300];
+        let ele1 = arr1.at(0);
+        let ele2 = arr1.at(-3);
+        document.write(ele1 + "<br>" + ele2 + "<br>");    //100 100
+
+        //200
+        let ele3 = arr1.at(1);
+        let ele4 = arr1.at(-2);
+        document.write(ele3 + "<br>" + ele4 + "<br>");    //200 200
+
+        //300
+        let ele5 = arr1.at(2);
+        let ele6 = arr1.at(-1);
+        document.write(ele5 + "<br>" + ele6 + "<br>");    //300 300
+    </script> -->
+
+    <!-- <script>
+        //assignment1
+        let arr1 = [`HTML`, `JavaScript`, `Bootstrap`, `JQuery`];
+
+        //read elements by using both positiv & nagative indexes ( at() )
+        let ele1 = arr1.at(0);
+        let ele2 = arr1.at(-4);
+        document.write(ele1 + "<br>" + ele2 + "<br>");  //HTML HTML
+
+        let ele3 = arr1.at(1);
+        let ele4 = arr1.at(-3);
+        document.write(ele3 + "<br>" + ele4 + "<br>");  //JavaScript JavaScript
+
+        let ele5 = arr1.at(2);
+        let ele6 = arr1.at(-2);
+        document.write(ele5 + "<br>" + ele6 + "<br>");   //Bootstrap Bootstrap
+
+        let ele7 = arr1.at(3);
+        let ele8 = arr1.at(-1);
+        document.write(ele7 + "<br>" + ele8 + "<br>");   //JQuery JQuery
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [20,30,40];
+
+        arr1.push(50);
+        console.log(arr1);         //[20, 30, 40, 50]
+
+        arr1.unshift(10);
+        console.log(arr1);         //[10, 20, 30, 40, 50]
+
+        arr1.pop();
+        console.log(arr1);         //[10, 20, 30, 40]
+
+        arr1.shift();
+        console.log(arr1);         //[20, 30, 40]
+    </script> -->
+
+    <!-- <script>
+        //assighnment2
+        let arr1 = [`HTML`, `JavaScript`, `Bootstrap`];
+
+        //add `JQuery` at end of array & display array   push()
+        arr1.push(`JQuery`);
+        console.log(arr1);    //['HTML', 'JavaScript', 'Bootstrap', 'JQuery']
+
+        //add `HTML` at start of array & display array   unshift()
+        arr1.unshift(`HTML`);
+        console.log(arr1);    // ['HTML', 'HTML', 'JavaScript', 'Bootstrap', 'JQuery']
+
+        //remove `JQuery` from end of array & display array   pop()
+        arr1.pop(`JQuery`);
+        console.log(arr1);    //['HTML', 'HTML', 'JavaScript', 'Bootstrap']
+
+         //remove `HTML` from start of array & display array   shift()
+         arr1.shift(`HTML`);
+        console.log(arr1);    //['HTML', 'JavaScript', 'Bootstrap']
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [1,2,3,4,5];
+
+        let new_arr = arr1.map((element,index)=>{
+            return element*100;
+        });
+        console.log(new_arr);      //[100, 200, 300, 400, 500]
+    </script> -->
+
+    <!-- <script>
+        //assignment3
+        let arr1 = [1000,2000,3000,4000,5000];
+             //[1,2,3,4,5]  -----map()
+
+         let new_arr = arr1.map((element,index)=>{
+            return element/1000;
+        });
+        console.log(new_arr);   //[1, 2, 3, 4, 5]
+    </script> -->
+
+    <!-- <script>
+        //assignment4
+        let arr1 = [1,2,3,4,5];
+             //[1,20,300,4000,50000] -----map()
+        let new_arr = arr1.map((element, index)=>{
+            return element * (10 ** index);
+        });
+        console.log(new_arr);   //[1, 20, 300, 4000, 50000]
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [ {"eno":111,"ename":"Emp1"},
+                     {"eno":222,"ename":"Emp2"},
+                     {"eno":333,"ename":"Emp3"}];
+
+        let new_arr = arr1.map((element,index)=>{
+            switch(index){
+                case 0:
+                    return {...element, "esal" : 10000};
+                case 1:
+                    return {...element, "esal" : 20000};
+                case 2:
+                    return {...element, "esal" : 30000};
+                default:
+                    return element;
+            }
+        });
+        console.table(new_arr);
+    </script> -->
+
+    <!-- <script>
+        //assignment5
+        let laptops = [{"pid":111,"pname":"Laptop1"},
+                       {"pid":222,"pname":"Laptop2"},
+                       {"pid":333,"pname":"Laptop3"}];
+
+                       //in first object add "price" : 10000, pimage : "https://ecommerceappln.s3.eu-north-1.amazonaws.com/laptop1.jpeg"
+
+                        
+                       //in second object add "price" : 20000, pimage : "https://ecommerceappln.s3.eu-north-1.amazonaws.com/laptop2.jpeg"
+
+                        
+                       //in third object add "price" : 30000, pimage : "https://ecommerceappln.s3.eu-north-1.amazonaws.com/laptop3.jpeg"
+                       let laptop = [{"pid":111,"pname":"Laptop1","image":"https://ecommerceappln.s3.eu-north-1.amazonaws.com/laptop1.jpeg"},
+                                      {"pid":222,"pname":"Laptop2","image":"https://ecommerceappln.s3.eu-north-1.amazonaws.com/laptop2.jpeg"},
+                                      {"pid":333,"pname":"Laptop3","image":"https://ecommerceappln.s3.eu-north-1.amazonaws.com/laptop3.jpeg"}];
+                        console.table(laptop);
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [1,2,3,4,5];
+        let new_arr = arr1.filter((element,index)=>{
+            return element <=3;
+        });
+        console.log(new_arr);                    //[1,2,3]
+    </script> -->
+
+    <!-- <script>
+        //assignment6
+        let arr1 = [100,200,300,400,500];
+          //display [100,200,300] ---filter()
+          let new_arr = arr1.filter((element,index)=>{
+            return element <=300;
+        });
+        console.log(new_arr);   //[100, 200, 300]
+    </script> -->
+
+    <!-- <script>
+        //assignment7
+        let emps = [{"eno":111,"ename":"Emp1","esal":10000},
+                    {"eno":222,"ename":"Emp2","esal":20000}, 
+                    {"eno":333,"ename":"Emp3","esal":30000},
+                    {"eno":444,"ename":"Emp4","esal":40000},
+                    {"eno":555,"ename":"Emp5","esal":50000}];
+
+        //display laptope whose price is greater than 30000 ---filter()
+        let new_arr = emps.filter((element,index)=>{
+            return element.esal < 30000;
+        });
+        console.table(new_arr);
+    </script> -->
+
+    <!-- <script>
+        //assignment8
+        let emps = [{"eno":111,"ename":"Emp1","esal":10000},
+                    {"eno":222,"ename":"Emp2","esal":20000}, 
+                    {"eno":333,"ename":"Emp3","esal":30000},
+                    {"eno":444,"ename":"Emp4","esal":40000},
+                    {"eno":555,"ename":"Emp5","esal":50000}];
+
+        //display Laptops whose price is greater than 30000 ---filter()
+        let new_arr = emps.filter((element,index)=>{
+            return element.esal > 30000;
+        });
+        console.table(new_arr);
+    </script> --> 
+
+    <!-- <script>
+        let arr1 = [1,2,3,4,5];
+
+        let res = arr1.reduce((firstElement,nextElement)=>{
+            return firstElement + nextElement;
+        },15);                                                // here 15 called accumulator
+        document.write(res + "<br>");
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [1,2,3,4,5];
+
+        let res = arr1.map((element,index)=>{
+            return element*100;
+        }).filter((element,index)=>{
+            return element < 300;
+        }).reduce((firstElement,nextElement)=>{
+            return firstElement+nextElement;
+        },200);
+        document.write(res + "<br>");                //500
+    </script> -->
+
+    <!-- <script>
+        arr1 = [`FNS`, `TO`, `WELCOME`];
+        let res = arr1.reduceRight((firstElement,nextElement)=>{
+            return firstElement + " " + nextElement;
+        });
+        document.write(res + "<br>");
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [10,20,30,40,50];
+        let res = arr1.every((element,index)=>{
+            return element > 5;
+        });
+        document.write(res + "<br>");     //true
+    </script> -->
+
+    <!-- <script>
+         let arr1 = [10,20,30,40,50];
+        let res = arr1.some((element,index)=>{
+            return element <=10;
+        });
+        document.write(res + "<br>");     //true
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [10,20,30,40,50];
+        let res = arr1.find((element,index)=>{
+            return element == 30;
+        });
+        document.write(res + "<br>");        //30
+
+        let res1 = arr1.includes(30);
+        document.write(res1 + "<br>");       //true
+        let res2 = arr1.includes(300);
+        document.write(res2 + "<br>");       //false
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [[1],[2],[3],[4],[5]];
+
+        let new_arr = arr1.flat(Infinity);
+        console.log(new_arr);                //[1, 2, 3, 4, 5]
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [[[[[[[[[[[1]]]]]]]]]],[[[[[[[[2]]]]]]]],[3]];
+        let new_arr = arr1.flat(Infinity);
+        console.log(new_arr);              //[1, 2, 3]
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [1,2,3];
+        let arr2 = ["one","two","three"];
+               //[ [1,"one"], [ 2,"two"], [3,"three"]]
+        let new_arr = arr1.flatMap((element,index)=>{
+            return[element,arr2[index]];
+        });
+          console.log(new_arr);               //[1, 'one', 2, 'two', 3, 'three']
+    </script> -->
+
+    <!-- <script>
+        //assignment9
+        let arr1 = [1,2,3,4,5];
+        let arr2 = ["one","two","three","four","five"];
+        let arr3 = ["एक","दो","तीन","चार","पांच"];
+
+        let new_arr = arr1.flatMap((element,index)=>{
+            return[element,arr2[index], arr3[index]];
+        });
+        console.log(new_arr);  //[1, 'one', 'एक', 2, 'two', 'दो', 3, 'three', 'तीन', 4, 'four', 'चार', 5, 'five', 'पांच']
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [10,20,30,40,50,60,70,80,90,100];
+
+        //delete 40,50
+        arr1.splice(3,2);
+        console.log(arr1);             //[10, 20, 30, 60, 70, 80, 90, 100]
+
+        //delete 80,90
+        arr1.splice(5,2);
+        console.log(arr1);             //[10, 20, 30, 60, 70, 100]
+
+        //delete 10
+        arr1.splice(0,1);
+        console.log(arr1);             //[20, 30, 60, 70, 100]
+
+        //delete 100
+        arr1.splice(4,1);
+        console.log(arr1);             //[20, 30, 60, 70]
+
+        //in place of 60, add 40,50
+        arr1.splice(2,0,40,50);
+        console.log(arr1);             //[20, 30, 40, 50, 60, 70]
+
+        //delete 20, and add 10,20
+        arr1.splice(0,1,10,20);
+        console.log(arr1);             //[10, 20, 30, 40, 50, 60, 70]
+
+        //delete 70 and 70, 80, 90, 100
+        arr1.splice(6,1,70,80,90,100);
+        console.log(arr1);             //[10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+    </script> -->
+
+    <!-- <script>
+       let arr1 = [10,20,30,40,50,60,70,80,90,100];
+       
+       console.log(arr1.slice(2,5));       //[30, 40, 50]
+
+       //choose 10
+       console.log(arr1.slice(0,1));       //[10]
+
+       //choose 100
+       console.log(arr1.slice(9));         //[100]
+
+       //choose 60,70,80,90,100
+       console.log(arr1.slice(5));         //[60, 70, 80, 90, 100]
+
+       //choose 10,20,30,40,50
+       console.log(arr1.slice(0,5));       // [10, 20, 30, 40, 50]
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [10,20,30];
+        let arr2 = [40,50,60];
+
+        let arr3 = [...arr1, ...arr2];
+        console.log(arr3);                 // [10, 20, 30, 40, 50, 60]
+    </script> -->
+
+    <!-- <script>
+        //assignment10
+        let arr1 = [10,20,30,40,50,60];
+             //[40,50,60,10,20,30]
+        let new_arr = arr1.slice(3).concat(arr1.slice(0,3));
+        console.log(new_arr);              //[40, 50, 60, 10, 20, 30]
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [10,20,30];
+           //[30,20,10]
+        let new_arr = arr1.reverse();
+        console.log(new_arr);               //[30, 20, 10]
+    </script> -->
+
+    <!--<script>
+        console.log( Array.from("Hello").reverse().toString().replace(",",""));      //ol,l,e,H
+        console.log( Array.from("HTML").reverse().toString().replace(/,/g,""));      //LMTH
+        console.log( Array.from("CSS").reverse().toString().replaceAll(",", ""));    //SSC
+        console.log( Array.from("JavaScript").reverse().join(""));                   //tpircSavaJ
+        console.log( "ReactJS".split("").reverse().join(""));                        //SJtcaeR
+    </script>-->
+
+    <!-- <script>
+        //assignment11
+        let arr1 = ["HTML", "CSS", "JavaScript", "Bootstrap", "JQuery"];
+           //["LMTH", "SSC", "tpircSavaJ", "partstooB", "yriuQJ"]
+           console.log( Array.from("HTML").reverse().toString().replace(/,/g,""));   //LMTH
+           console.log( Array.from("CSS").reverse().toString().replaceAll(",", "")); //SSC
+           console.log( Array.from("JavaScript").reverse().join(""));                //tpircSavaJ
+           console.log( Array.from("Bootstrap").reverse().join(""));                 //partstooB
+           console.log( Array.from("JQuery").reverse().join(""));                    //yreuQJ
+    </script> -->
+
+    <!-- <script>
+        //assignment12
+         let arr2 = ["HTML", "CSS", "JavaScript", "Bootstrap", "JQuery"];
+         //["LMTH", "SSC", "tpircSavaJ", "Bootstrap", "yriuQJ"]
+    </script> -->
+
+    <!-- <script>
+        let str = " Hello ";
+        console.log(str.length);             //7
+        console.log(str.trimStart().length); //6
+        console.log(str.trimEnd().length);   //6
+        console.log(str.trim().length);      //5
+    </script> -->
+
+    <!-- <script>
+        let str = "FNS";
+        console.log(str.padStart(6,"*").padEnd(9,"*"));    //***FNS***
+    </script> -->
+
+    <!-- <script>
+        let str = "JavaScript";
+        //#####JavaScript##### ----padStart() & padEnd()
+        console.log(str.padStart(15,"#").padEnd(20,"#"));  //#####JavaScript#####
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [10,10,10,10,10];
+        arr1.fill(20,1);
+        console.log(arr1);           // [10, 20, 20, 20, 20]
+        arr1.fill(30,2,3);
+        console.log(arr1);           //[10, 20, 30, 20, 20]
+        arr1.fill(40,3,4);
+        console.log(arr1);           //[10, 20, 30, 40, 20]
+        arr1.fill(50,4);
+        console.log(arr1);           //[10, 20, 30, 40, 50]
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [10,50,20,40,30];
+
+        let new_arr1 = arr1.sort((num1,num2)=>{
+            return num1-num2;
+        });
+        console.log(new_arr1);                    // [10, 20, 30, 40, 50]
+
+
+        let new_arr2 = arr1.sort((num1,num2)=>{
+            return num2-num1;
+        });
+        console.log(new_arr2);                    //[50, 40, 30, 20, 10]
+    </script> -->
+
+    <!-- <script>
+        //assignment14
+        let arr1 = [10,50,20,40,30];
+        //find 1st min and 2nd min
+        //find 1st max and 2nd max
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [10,20,30,40,50];
+        //findIndex() uesed to find the index from the elements
+        let x = arr1.findIndex((element,index)=>{
+            return element == 30;
+        });
+        console.log(x);                            //2
+
+        let y = arr1.findIndex((element,index)=>{
+            return element == 50;
+        });
+        console.log(y);                            //4
+
+        let a = arr1.findIndex((element,index)=>{
+            return element == 10;
+        });
+        console.log(a);                            //0
+
+        let b = arr1.findIndex((element,index)=>{
+            return element == 40;
+        });
+        console.log(b);                            //3
+
+        let c = arr1.findIndex((element,index)=>{
+            return element == 20;
+        });
+        console.log(c);                            //1
+        
+        let d = arr1.findIndex((element,index)=>{
+            return element == 100;
+        });
+        console.log(d);                            //-1
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [10,20,30,40,50];
+         //delete 30
+         arr1.splice(arr1.findIndex((element,index)=>{
+            return element == 30;
+         }),1);
+         console.log(arr1);                        //[10, 20, 40, 50]
+
+         //delete 10
+         arr1.splice(arr1.findIndex((element,index)=>{
+            return element == 10;
+         }),1);
+         console.log(arr1);                        //[20, 40, 50]
+         
+         //delete 20
+         arr1.splice(arr1.findIndex((element,index)=>{
+            return element == 20;
+         }),1);
+         console.log(arr1);                        //[40, 50]
+
+         //delete 40
+         arr1.splice(arr1.findIndex((element,index)=>{
+            return element == 40;
+         }),1);
+         console.log(arr1);                        //[50]
+
+         //delete 50
+         arr1.splice(arr1.findIndex((element,index)=>{
+            return element == 50;
+         }),1);
+         console.log(arr1);                        //[]
+    </script> -->
+
+    <!-- <script>
+        //assignment15
+        let laptops = [{"pid":111,"pname":"Laptop1","price":10000},
+                       {"pid":222,"pname":"Laptop2","price":20000},
+                       {"pid":333,"pname":"Laptop3","price":30000},
+                       {"pid":444,"pname":"Laptop4","price":40000},
+                       {"pid":555,"pname":"Laptop5","price":50000}];
+
+        //delete Laptop3 with the help of splice() and findIndex()
+        laptops.splice(laptops.findIndex((element,index)=>{
+            return element == {"pid":333,"pname":"Laptop3","price":30000};
+         }),1);
+         console.table(laptops); 
+    </script> -->
+
+    <!-- <script>
+        let str = "Hello ";
+        console.log(str.repeat(5));  //Hello Hello Hello Hello Hello 
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [10,20,10,30,40,10,20];
+
+        let new_arr = arr1.filter((element,index)=>{
+            return arr1.indexOf(element) == index;
+        });
+        console.log(new_arr);      //[10, 20, 30, 40]
+    </script> -->
+
+    <!-- <script>
+        let str = "Welcome to FNS!!!";
+        let arr = str.split(" ");
+        console.log(arr);              //['Welcome', 'to', 'FNS!!!']
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [10,20,10,10,20,10];
+        console.log(arr1.lastIndexOf(10));      //4
+        console.log(arr1.lastIndexOf(20));      //5
+    </script> -->
+
+    <!-- <script>
+        let str = "welcome to fns!!!";
+
+        let portion1 = str.substring(0,7);
+        console.log(portion1);                //welcome
+
+        //to
+        let portion2 = str.substring(7,10);
+        console.log(portion2);                //to
+
+        //fns!!!
+        let portion3 = str.substring(10);
+        console.log(portion3);                //fns!!!
+    </script> -->
+
+    <!-- <script>
+        //assignment16
+         let str = "welcome to fns!!!";
+
+         let portion1 = str.substr(0,7);
+         console.log(portion1);              //welcome
+         
+         //to
+         let portion2 = str.substr(8,2);
+         console.log(portion2);              //to
+
+         //fns!!!
+         let portion3 = str.substr(11);
+         console.log(portion3);               //fns!!!
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [10,20,30,40,50];
+
+        delete arr1[2];
+        console.log(arr1.length);         //5
+
+        console.log(arr1);                //[10, 20, empty, 40, 50]
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [1,2,3,4,5,6,7,8,9,10];
+
+        arr1.copyWithin(3,6);
+        console.log(arr1);                // [1, 2, 3, 7, 8, 9, 10, 8, 9, 10]
+    </script> -->
+
+    <!-- <script>
+        let arr1 = [1,2,3,4,5,6,7,8,9,10];
+
+        arr1.copyWithin(2,8);
+        console.log(arr1);                //[1, 2, 9, 10, 5, 6, 7, 8, 9, 10]
+    </script> -->
+</body>
+</html>
